@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+.venv/
+
+# Model artefacts (large binaries — regenerate with model_training.py)
+flood_model.pkl
+scaler.pkl
+
+# Data (regenerated)
+flood_data.csv
+model_metrics.json
+
+# Generated plots
+confusion_matrix.png
+feature_importance.png
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
